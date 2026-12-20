@@ -15,11 +15,11 @@ This project monitors a laser beam aimed at a Light Dependent Resistor (LDR) con
 
 | Component | Details / Value | Notes |
 | :--- | :--- | :--- |
-| Microcontroller | ESP32 Dev Board | Inferred from GPIO pinout & 12-bit ADC threshold (`TSHD = 2500`); `TODO: exact board model` |
-| Light Sensor | LDR (Photoresistor) | Connected to `GPIO 34` (ADC1); `TODO: voltage divider resistor value` |
+| Microcontroller | ESP32 Dev Board | Inferred from GPIO pinout & 12-bit ADC threshold (`TSHD = 2500`) <!-- TODO: exact board model --> |
+| Light Sensor | LDR (Photoresistor) | Connected to `GPIO 34` (ADC1) <!-- TODO: voltage divider resistor value --> |
 | Laser Emitter | Laser Diode Module | Driven from `GPIO 5` |
-| Status Display | 7-Segment Display (1-digit) | `TODO: common anode vs. common cathode & current-limiting resistor values` |
-| Indicator LEDs | 1x Red LED, 1x Green LED | `TODO: series resistor values` |
+| Status Display | 7-Segment Display (1-digit) | <!-- TODO: common anode vs. common cathode & current-limiting resistor values --> |
+| Indicator LEDs | 1x Red LED, 1x Green LED | <!-- TODO: series resistor values --> |
 | Audio Output | Buzzer/speaker (driven with `tone()`) | Driven via `tone()` on `GPIO 17` |
 
 ## Wiring
@@ -28,14 +28,14 @@ Pin mapping extracted directly from [Laser_Detection_Code.ino](src/Laser_Detecti
 
 | Signal / Part | Code Identifier | ESP32 GPIO | Direction | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| LDR Sensor | `LDR` | `GPIO 34` | Input (Analog) | `TODO: voltage divider schematic` |
+| LDR Sensor | `LDR` | `GPIO 34` | Input (Analog) | <!-- TODO: voltage divider schematic --> |
 | Laser Module | `LSR` | `GPIO 5` | Output | Set `HIGH` in `setup()` |
 | Red LED | `LED_R` | `GPIO 2` | Output | Active when beam is interrupted |
 | Green LED | `LED_G` | `GPIO 19` | Output | Pulses when beam is restored |
 | Speaker / Buzzer | `SPK` | `GPIO 17` | Output (`tone`) | Plays alert and restore tones |
 | 7-Segment (a–g) | `sgmPins[7]` | `GPIO 32, 33, 25, 26, 14, 27, 13` | Output | Segment order `a, b, c, d, e, f, g` |
 
-> `TODO: add full wiring diagram / schematic in docs/`
+<!-- TODO: add full wiring diagram / schematic in docs/ -->
 
 ## How It Works
 
@@ -57,12 +57,12 @@ flowchart TD
 
 ## Challenges and What I Learned
 
-- `TODO: add notes on LDR ambient-light calibration and threshold tuning`
+<!-- TODO: add notes on LDR ambient-light calibration and threshold tuning -->
 
 ## Results
 
 - Detects laser beam interruption and restoration with visual (LED + 7-segment) and audio feedback.
-- `TODO: add YouTube demo link and test notes`
+<!-- TODO: add YouTube demo link and test notes -->
 
 ## How to Build / Run
 
