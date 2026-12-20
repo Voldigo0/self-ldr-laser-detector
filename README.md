@@ -20,7 +20,7 @@ This project monitors a laser beam aimed at a Light Dependent Resistor (LDR) con
 | Laser Emitter | Laser Diode Module | Driven from `GPIO 5` |
 | Status Display | 7-Segment Display (1-digit) | `TODO: common anode vs. common cathode & current-limiting resistor values` |
 | Indicator LEDs | 1x Red LED, 1x Green LED | `TODO: series resistor values` |
-| Audio Output | Passive Buzzer / Speaker | Driven via `tone()` on `GPIO 17` |
+| Audio Output | Buzzer/speaker (driven with `tone()`) | Driven via `tone()` on `GPIO 17` |
 
 ## Wiring
 
@@ -61,7 +61,7 @@ flowchart TD
 
 ## Results
 
-- Successfully detects laser beam interruption and restoration with visual (LED + 7-segment) and audio feedback.
+- Detects laser beam interruption and restoration with visual (LED + 7-segment) and audio feedback.
 - `TODO: add YouTube demo link and test notes`
 
 ## How to Build / Run
